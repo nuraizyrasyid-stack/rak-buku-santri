@@ -1,16 +1,38 @@
-# React + Vite
+# Rak Buku Santri
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplikasi pelacak buku bacaan untuk membantu pembaca mencatat buku yang ingin dibaca, sedang dibaca, dan sudah selesai.
 
-Currently, two official plugins are available:
+## Fitur
+- **Dashboard:** Menampilkan 3 kartu statistik (Total, Sedang Dibaca, Selesai) dan grafik distribusi genre (Chart.js).
+- **Jelajah (Explore):** Pencarian judul/penulis, filter status, dan panel rekomendasi dari API Open Library.
+- **Fitur Unik:** Tombol Favorit (★) & Filter "Hanya Favorit" untuk mempermudah mencari buku kesayangan.
+- **Kelola (Manage):** Form CRUD (Tambah, Edit, Hapus) dengan validasi input.
+- **Penyimpanan Lokal:** Data tersimpan di `localStorage` melalui custom hook `useLocalStorage` (data tidak hilang saat di-refresh).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React (JavaScript/JSX) + Vite
+- Tailwind CSS
+- React Router DOM
+- Chart.js & react-chartjs-2
+- Native Fetch API
 
-## React Compiler
+## Cara Menjalankan
+1. Clone repo ini.
+2. Jalankan `npm install`.
+3. Jalankan `npm run dev`.
+4. Buka `http://localhost:5173`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Link Demo
+*(Ganti tulisan di bawah ini dengan link Vercel milikmu)*
+[Buka Rak Buku Santri](https://rak-buku-santri.vercel.app/)
 
-## Expanding the Oxlint configuration
+## Dokumen
+- [Rancangan proyek](DESIGN.md)
+- [Catatan penggunaan AI](AI-LOG.md)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Self-Assessment
+- [x] Pengguna dapat menambah, melihat, mengedit, dan menghapus item.
+- [x] Perubahan tetap ada setelah refresh.
+- [x] Search, filter, detail, statistik, dan fitur unik berfungsi.
+- [x] Loading/error API, input invalid, dan rute tidak valid bisa didemokan.
+- [x] Tampilan ponsel dan desktop sudah diuji.
